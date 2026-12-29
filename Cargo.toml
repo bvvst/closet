@@ -1,0 +1,33 @@
+[package]
+name = "closet"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+fastrand = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tempfile = "3"
+
+[dependencies.rune]
+git = "https://github.com/anomalyco/rune"
+rev = "ab9fd400ddb4586169650c6d4172acca4262f868"
+default-features = false
+features = [
+    "embedded-sans", "metal-backend", "metal-wgsl-compiler", "accessibility",
+    "macos-standard-menus", "webp", "text-edit", "retained-paint", "x11",
+]
+
+[dev-dependencies.rune]
+git = "https://github.com/anomalyco/rune"
+rev = "ab9fd400ddb4586169650c6d4172acca4262f868"
+default-features = false
+features = ["devtools", "png"]
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+strip = "debuginfo"

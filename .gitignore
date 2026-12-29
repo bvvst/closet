@@ -1,0 +1,16 @@
+.DS_Store
+/target/
+.closet-*.tmp
+/Closet.app/
+/source/
+/processed/
+/closet.json
+*.app/
+*.dmg
+*.icns
+*.p8
+*.pem
+*.cer
+*.p12
+*.certSigningRequest
+.env*
